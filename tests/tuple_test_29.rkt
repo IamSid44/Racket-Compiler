@@ -1,0 +1,6 @@
+(let ([v1 (vector 10 20)])
+  (let ([v2 (vector 15 25)])
+    (let ([v3 (vector 5)])
+      (if (eq? v1 v2)
+        (- (+ (vector-ref v1 0)))
+        (+ (+ (vector-ref v2 1) (vector-ref v3 0)))))))

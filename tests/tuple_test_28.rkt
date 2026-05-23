@@ -1,0 +1,5 @@
+(let ([v (vector 16 20 24)])
+  (let ([a (vector-ref v 0)])
+    (let ([b (vector-ref v 1)])
+      (let ([c (vector-ref v 2)])
+        (- (+ (+ a b) c))))))

@@ -1,0 +1,5 @@
+(define (inc [x : Integer]) : Integer (+ x 1))
+(define (dec [x : Integer]) : Integer (- x 1))
+(let ([flag #t])
+  ((if flag inc dec)
+   (begin (set! flag #f) 10)))

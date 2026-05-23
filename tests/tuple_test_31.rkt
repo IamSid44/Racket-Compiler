@@ -1,0 +1,23 @@
+(let ([n (read)])
+  (let ([cfg (vector 10 20 0)])
+    (let ([i 0])
+      (let ([sum 0])
+        (let ([flip #t])
+          (let ([bonus 0])
+            (begin
+              (if (< n 3)
+                  (vector-set! cfg 2 40)
+                  (vector-set! cfg 2 30))
+              (while (< i n)
+                (begin
+                  (if flip
+                      (set! sum (+ sum (vector-ref cfg 0)))
+                      (set! sum (+ sum (vector-ref cfg 1))))
+                  (if (eq? i 2)
+                      (set! bonus (vector-ref cfg 2))
+                      (void))
+                  (set! flip (not flip))
+                  (set! i (+ i 1))))
+              (if (and (> sum 0) (or flip (not flip)))
+                  (+ (+ sum bonus) 76)
+                  0))))))))

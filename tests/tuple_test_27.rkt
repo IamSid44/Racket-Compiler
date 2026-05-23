@@ -1,0 +1,7 @@
+(let ([v (vector 25 35 45)])
+	(let ([threshold 30])
+		(if (< (vector-ref v 0) threshold)
+				(vector-ref v 0)
+				(if (< (vector-ref v 1) threshold)
+						(vector-ref v 1)
+						(vector-ref v 2)))))
